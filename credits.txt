@@ -1,0 +1,636 @@
+英超主场  /  PREMIER GROUNDS    2026–27
+
+一份独立制作的三维球场体验。俱乐部、联赛、场馆运营方及其他品牌均拥有各自的名称和标志。本作未经上述组织背书。
+看台轮廓、檐口、座椅图案和门厅参考实景，装配、装饰和部分尺寸由建模推算。改建中的场馆采用选定阶段的形态。
+座号用来定位模型里的观赛视点。购票、入场及无障碍服务请查询各俱乐部官网。
+所有场景由模型渲染。研究时使用的照片、录像未随本网页发布。
+
+联赛与各主场
+
+Premier League · 2026/27
+https://www.premierleague.com/en/news/4365156
+https://www.premierleague.com/en/news/4725666/all-you-need-to-know-about-the-20-premier-league-stadiums
+https://resources.premierleague.pulselive.com/premierleague/document/2026/12/22/2449e8a1-f9d5-43ee-a23e-4fcf16d2f0e8/TM2040_PL-Handbook-and-Collateral-2026-27_17.12.pdf
+
+伯恩茅斯    /    Vitality Stadium
+  AFC Bournemouth · works  https://www.afcb.co.uk/stadium-updates/
+  AFC Bournemouth · stand map  https://images.gc.afcbournemouthservices.co.uk/06ed9980-1170-11f1-8aca-cf7f6de2e1ef.pdf#page=7
+  Vital Football · new seating  https://vitalfootball.co.uk/afc-bournemouth-stadium-redevelopment-update/
+  South Stand · construction phase  https://buzz.bournemouth.ac.uk/2026/11/cherries-begin-construction-of-new-7000-seater-south-stand/
+  Roundtable · West Stand seating  https://roundtable.io/sports/soccer/premier-league/afc-bournemouth/news/afc-bournemouth-issue-major-vitality-stadium-warning-ahead-of-everton
+  Environment Agency · SZ1090  https://environment.data.gov.uk/tiles/collections/survey/lidar_composite_first_return_dsm/2022/1/SZ1090
+  https://resources.premierleague.com/premierleague/badges/t91.svg
+
+阿森纳    /    Emirates Stadium
+  Smith of Derby · Four-metre dial  https://www.smithofderby.com/projects/emirates-stadium/
+  Arsenal · The Arsenal Clock  https://www.arsenal.com/feature/the-arsenal-clock-down-the-years-avwoY5x7Ou60
+  Emirates Stadium · Seating plan  https://www.arsenal.nu/seating_plan.pdf
+  Steel Construction · Roof structure  https://www.newsteelconstruction.com/wp/ssda-2006-the-emirates-stadium-arsenal-fc-london/
+  Sir Robert McAlpine · Emirates Stadium  https://www.srm.com/projects/emirates-stadium/
+  Arsenal · Eight works on the exterior  https://arsenal-fc.shorthandstories.com/new-artwork-revealed-for-emirates-stadium/index.html
+  digiLED · 2022 corner screens  https://www.digiled.com/the-emirates-arsenal-football-stadium-highlights-screens/
+  Crystal Palace FC · East Stand before the match  https://www.cpfc.co.uk/news/information/going-to-the-game-arsenal-v-palace-matchday-guide-april-2025/
+  Arsenal FC · Honours  https://www.arsenal.com/history
+  Arsenal Hospitality · N7 Executive Box  https://hospitality.arsenal.com/packages/executive-box-n7
+  Portview · The Avenell Club  https://portview.co.uk/case-studies/arsenal-fc-avenell-club/
+  https://resources.premierleague.com/premierleague/badges/t3.svg
+
+阿斯顿维拉    /    Villa Park
+  Aston Villa · North Stand 2026/27  https://www.avfc.co.uk/news/2026/april/21/news-aston-villa-announces-north-stand-redevelopment-plan-for-2026-27-season/
+  Premier League · Villa Park  https://www.premierleague.com/en/news/4778099/away-fan-guide-aston-villa
+  Holte End · façade  https://commons.wikimedia.org/wiki/File:Facade_of_the_Holte_End_stand,_Villa_Park.jpg
+  North Stand · December 2026  https://footballgroundguide.com/news/fresh-villa-park-footage-shows-impressive-north-stand-transformation-as-christmas-break-nears.html
+  Environment Agency · SP0590  https://environment.data.gov.uk/tiles/collections/survey/lidar_composite_first_return_dsm/2022/1/SP0590
+  https://resources.premierleague.com/premierleague/badges/t7.svg
+
+布伦特福德    /    Gtech Community Stadium
+  Brentford FC · Sensory room and glazed viewing area  https://www.brentfordfc.com/en/accessibility
+  Brentford FC · Oxford & Cambridge lounge  https://events.brentfordfc.com/spaces-facilities/the-oxford-cambridge/
+  Brentford FC · South Stand entrance  https://events.brentfordfc.com/news/7-reasons-gtech-community-stadium-is-the-perfect-west-london-banqueting-venue/
+  Brentford FC · Box office  https://www.brentfordfc.com/en/news/article/changes-to-matchday-upgrades-of-brentford-season-tickets
+  Brentford FC · Stand map and seat pitch  https://res.cloudinary.com/brentford-fc/image/upload/v1753950269/Access_Statment_25-26_za4riu.pdf#page=6
+  AFL Architects · Brentford Community Stadium  https://www.afl-architects.com/projects/brentford-community-stadium
+  AFL Architects · Photographs on completion  https://www.afl-architects.com/news/practical-completion-of-brentford-community-stadium
+  Steel Construction · Roof and railway constraints  https://www.newsteelconstruction.com/wp/brentford-community-stadium/
+  Historic England · Kew Bridge tower  https://historicengland.org.uk/listing/the-list/list-entry/1080310
+  https://resources.premierleague.com/premierleague/badges/t94.svg
+
+布莱顿    /    American Express Stadium
+  Structural Steel Design Awards · Falmer  https://steelconstruction.info/case-studies/leisure-buildings/american-express-community-stadium-brighton/
+  Webb Yates · roof engineering  https://webbyates.com/projects/american-express-community-stadium/
+  Brighton & Hove Albion · inside the Amex  https://www.brightonandhovealbion.com/inside-the-amex
+  Brighton & Hove Albion · reception map  https://www.brightonandhovealbion.com/amex-stadium-map
+  BDP · The Terrace  https://www.bdp.com/uk/news/the-terrace-fan-zone-opens-at-brighton-s-amex-stadium
+  Albion · access map  https://assets.ctfassets.net/rrpvignygaa1/46IIld7Pxh2JkK59m94zsv/bdd8d4b6f910f78196d357200a110314/BHAFC-Access-Statement.pdf#page=11
+  Environment Agency · TQ3005  https://environment.data.gov.uk/tiles/collections/survey/lidar_composite_first_return_dsm/2022/1/TQ3005
+  https://resources.premierleague.com/premierleague/badges/t36.svg
+
+切尔西    /    Stamford Bridge
+  Chelsea FC · Stand and tier map  https://www.chelseafc.com/en/seating-plan
+  Chelsea FC · West Stand in August 2025  https://www.chelseafc.com/en/news/article/pre-season-briefing-2025-26-part-one
+  Chelsea FC · Osgood memorial  https://www.chelseafc.com/en/news/article/the-peter-osgood-statue-story
+  Chelsea FC · The Shed end wall  https://www.chelseafc.com/en/news/article/chelsea-vs-liverpool-postponed
+  Chelsea FC · West Stand seat mosaic  https://www.chelseafc.com/en/stadium-tours-and-museum
+  Chelsea FC · Stadium history  https://www.chelseafc.com/en/stadium-history?ssoc=1
+  Chelsea FC · Aerial view  https://res.cloudinary.com/chelsea-production/image/upload/c_fit%2Ch_630%2Cw_1200/v1/editorial/stadium-views/stamford_bridge_-_aerial_view_5
+  KSS · Westview upper tier  https://www.kssgroup.com/projects/westview-stamford-bridge
+  Westlind · Stamford Bridge screens  https://westlind.com/projects/cfc
+  Chelsea FC · LED screens  https://www.chelseafc.com/en/news/article/new-big-screens-and-improved-turnstiles-installed-at-stamford-br
+  Football Ground Guide · Photographs  https://footballgroundguide.com/leagues/england/premier-league/stamford-bridge-chelsea.html
+  https://resources.premierleague.com/premierleague/badges/t8.svg
+
+考文垂    /    Coventry Building Society Arena
+  Coventry City · stadium layout  https://images.gc.coventrycityfcservices.co.uk/e15ce7f0-ca1d-11f0-9a54-7f2ec289e97b.pdf#page=11
+  Oxford United · East Stand in 2026  https://www.oufc.co.uk/news/coventry-city-vs-oxford-united-match-preview
+  Arena · roof signs  https://www.coventrybuildingsocietyarena.co.uk/news/installation-of-new-roof-signs-begins-at-coventry-building-society-arena
+  Metsec · steel structure  https://www.metsec.com/ricoh-arena-coventry/
+  Robert Bird · multipurpose arena  https://www.robertbird.com/rbg-projects/coventry-arena/
+  Display Daily · south screen  https://displaydaily.com/new-led-screens-being-installed-at-uk-football-stadium/
+  Environment Agency · SP3080  https://environment.data.gov.uk/tiles/collections/survey/lidar_composite_first_return_dsm/2022/1/SP3080
+  https://resources.premierleague.com/premierleague/badges/t9.svg
+
+水晶宫    /    Selhurst Park
+  Crystal Palace FC · Selhurst Park centenary  https://www.cpfc.co.uk/selhurst-park/events/100-years-of-selhurst-park/
+  Crystal Palace FC · Visitor guide  https://www.cpfc.co.uk/information/guide-visiting-selhurst-park/
+  Historic building record · Main Stand  https://docs.planning.org.uk/20250718/117/SZ8FIJJLJZT00/nk4j1nvpx0804qrw.pdf
+  Crystal Palace FC · Main Stand works  https://www.cpfc.co.uk/crystal-palace-main-stand-redevelopment/
+  Croydon Council · Stand capacities and executive boxes  https://croydon.moderngov.co.uk/documents/s41060/Item%206.1%20Selhurst%20Park%20Stadium%20SE25.pdf#page=13
+  Crystal Palace FC · Whitehorse Lane boxes  https://www.cpfc.co.uk/hospitality/hospitality-product-match-sponsorship/
+  Football Ground Guide · SELHURST PARK photos  https://footballgroundguide.com/leagues/england/premier-league/selhurst-park-crystal-palace.html
+  https://resources.premierleague.com/premierleague/badges/t31.svg
+
+埃弗顿    /    Hill Dickinson Stadium
+  Everton · South Stand  https://stories.evertonfc.com/south-stand/
+  Everton · East Stand  https://stories.evertonfc.com/east-stand/
+  BCSA · Structural Steel Design Awards 2026, pp. 16–17  https://www.bcsa.org.uk/upload/Resources/SSDA/SSDA%202026/SSDA%20Brochure%202026.pdf#page=16
+  Architecture Today · BDP Pattern  https://architecturetoday.co.uk/hill-dickinson-stadium-everton-fc-bdp-pattern/
+  Lindner Prater · glazed and perforated façade  https://www.lindnerprater.co.uk/projects/everton-fc
+  Brick Development Association · brickwork  https://www.brick.org.uk/brick-awards/2025-shortlist/urban-regeneration/everton-football-club
+  https://resources.premierleague.com/premierleague/badges/t11.svg
+
+富勒姆    /    Craven Cottage
+  Fulham FC · Craven Cottage map  https://s3.eu-west-1.amazonaws.com/gc-media-assets.fulhamfc.com/57aa7ac0-2198-11ee-bbb1-bfc22ae9558a.pdf#page=4
+  Historic England · Pavilion and stand  https://historicengland.org.uk/images-books/publications/played-in-london-directory-sporting-assets-london/directoryofhistoricsportingassetsinlondon/#page=61
+  Fulham FC · Planning summary  https://repo.images.fulhamfc.com/Craven-Cottage-Riverside-Stand-Planning-Summary-November-2017.pdf
+  Populous · Fulham Pier  https://populous.com/showcases/fulham-fc-riverside-stand-redevelopment
+  Steel Construction · Riverside cantilever  https://steelconstruction.info/case-studies/leisure-buildings/riverside-development-craven-cottage-fulham-fc/
+  Football Ground Guide · Stand and pavilion photos  https://footballgroundguide.com/leagues/england/premier-league/craven-cottage-fulham.html
+  https://resources.premierleague.com/premierleague/badges/t54.svg
+
+赫尔城    /    MKM Stadium
+  Hull City · 2026 access statement  https://images.gc.hullcityfcservices.co.uk/b4525620-18b8-11f1-91ef-d549be96445a.pdf
+  Tigers Events · west entrance p. 14  https://images.gc.hullcityfcservices.co.uk/99d86660-714a-11f0-8711-67be29550540.pdf#page=14
+  New Steel Construction · Hull Stadium  https://www.newsteelconstruction.com/wp/hull-stadium/
+  TU Wien · roof systems pp. 110–111  https://repositum.tuwien.at/bitstream/20.500.12708/12747/2/Bader%20Thomas%20Karl%20-%202007%20-%20Adaptability%20and%20structural%20design%20of%20stadia.pdf#page=117
+  Environment Agency · TA02ne  https://environment.data.gov.uk/tiles/collections/survey/lidar_composite_first_return_dsm/2022/1/TA0525
+  https://resources.premierleague.com/premierleague/badges/t88.svg
+
+伊普斯维奇    /    Portman Road
+  Ipswich Town · stadium map  https://s3.eu-west-1.amazonaws.com/gc-media-assets.gc.ipswichtownfcservices.co.uk/c437f040-9b08-11f1-a736-bb7948c24418.pdf#page=5
+  Ipswich Town · stand layout  https://assetlibrary.itfc-app.co.uk/matchdaypricesv2.pdf#page=2
+  Football Ground Guide · 2026 works  https://footballgroundguide.com/news/portman-road-redevelopment-work-begins
+  Construction Anglia · west concourse  https://constructionanglia.com/news/construction-well-underway-on-west-stand-upgrades-at-ipswich-towns-portman-road/
+  Environment Agency · TM1540  https://environment.data.gov.uk/tiles/collections/survey/lidar_composite_first_return_dsm/2022/1/TM1540
+  https://resources.premierleague.com/premierleague/badges/t40.svg
+
+利兹联    /    Elland Road
+  KSS · existing stadium and site survey  https://docs.planning.org.uk/20250710/205/SYVIS4JBK9B00/jbw6a7t3da0nu7l5.pdf#page=7
+  Leeds United · west stand works  https://www.leedsunited.com/en/news/west-stand-update-september-2026
+  Leeds United · north-east ticket office  https://www.leedsunited.com/en/news/west-stand-update-august-2026
+  Buro Happold · temporary lighting  https://docs.planning.org.uk/20250710/205/SYVIS4JBK9B00/8ydwywzji7h2fsd0.pdf#page=10
+  StadiumDB · Elland Road  https://stadiumdb.com/stadiums/eng/elland_road
+  Environment Agency · SE23se  https://environment.data.gov.uk/tiles/collections/survey/lidar_composite_first_return_dsm/2022/1/SE2530
+  https://resources.premierleague.com/premierleague/badges/t2.svg
+
+利物浦    /    Anfield
+  Liverpool FC · stadium plan, p. 5  https://backend.liverpoolfc.com/sites/default/files/2026-01/LFC_Visiting_Fans_Booklet_be6a8654d01a9d32e6362c4ee2d2bd30.pdf#page=5
+  Liverpool FC · current aerial  https://www.liverpoolfc.com/news/anfield-crowned-uks-best-landmark-remarkable-venue-awards-2024
+  KSS · Main Stand  https://www.kssgroup.com/projects/main-stand-liverpool
+  KSS · Anfield Road Stand  https://www.kssgroup.com/projects/anfield-road-expansion-liverpool-2
+  New Steel Construction · 140 m roof  https://www.newsteelconstruction.com/wp/anfield-opens-its-new-main-stand/
+  Environment Agency · SJ39se  https://environment.data.gov.uk/tiles/collections/survey/lidar_composite_first_return_dsm/2022/1/SJ3590
+  https://resources.premierleague.com/premierleague/badges/t14.svg
+
+曼城    /    Etihad Stadium
+  Manchester City · The Pep Guardiola Stand  https://www.mancity.com/ticketing-and-hospitality/the-pep-guardiola-stand
+  Arup · The Etihad Stadium  https://www.arup.com/en-us/projects/etihad-stadium/
+  City · Redevelopment  https://www.mancity.com/etihad-stadium-consultation
+  https://resources.premierleague.com/premierleague/badges/t43.svg
+
+曼联    /    Old Trafford
+  Manchester United · Old Trafford  https://www.manutd.com/en/visit-old-trafford
+  William Hare · Old Trafford Quadrants  https://hare.com/projects/old-trafford-quadrants/
+  AS Roma · Old Trafford plan  https://media.asroma.com/prod/files/file/gm-082b3325-ff0a-4489-a0f0-f28070f146b5-flyer-ga-manchester-unted-fc-as-roma-031126.pdf#page=4
+  Environment Agency · SJ8095  https://environment.data.gov.uk/tiles/collections/survey/lidar_composite_first_return_dsm/2022/1/SJ8095
+  https://resources.premierleague.com/premierleague/badges/t1.svg
+
+纽卡斯尔联    /    St. James’ Park
+  Newcastle United · stadium and access plans  https://assets.ctfassets.net/9ec6988xevcz/rSnpAY1Lteb7yOOkZxh9I/6243bf613608a71a5c4a2a5e56d1934b/Access_Statement_August_25.pdf
+  Newcastle United · seating categories  https://assets.ctfassets.net/9ec6988xevcz/CMRWByepkgK97u0vzvHhV/fcd1e3499bf74001852f8d3fcdcda4b4/Seating_Categories.pdf
+  TU Wien · cantilevers, p. 121  https://repositum.tuwien.at/bitstream/20.500.12708/12747/2/Bader%20Thomas%20Karl%20-%202007%20-%20Adaptability%20and%20structural%20design%20of%20stadia.pdf#page=128
+  Hathaway · façade construction  https://www.hathaway-roofing.co.uk/projects/leisure-stadia/st-james-park-newcastle/
+  ITV · north-east screen  https://www.itv.com/news/tyne-tees/story/2014-10-18/match-delayed-because-of-loose-screen/
+  Environment Agency · NZ26sw  https://environment.data.gov.uk/tiles/collections/survey/lidar_composite_first_return_dsm/2022/1/NZ2060
+  https://resources.premierleague.com/premierleague/badges/t4.svg
+
+诺丁汉森林    /    The City Ground
+  Nottingham Forest · John Robertson Stand  https://www.nottinghamforest.co.uk/news/2026/may/19/forest-to-honour-john-robertson-with-stand-renaming-at-sunday-s-season-finale/
+  Forest · ground plan  https://s3.eu-west-1.amazonaws.com/gc-media-assets.gc.nffcservices.co.uk/7ce78290-c97f-11ed-860c-330d3ce1d4db.pdf#page=1
+  Benoy · Trent End hospitality  https://docs.planning.org.uk/20231215/64/S58E3DNLILF00/mv6s1j5zctncoqvi.pdf#page=7
+  Historic England · Trent Bridge  https://historicengland.org.uk/listing/the-list/list-entry/1254550
+  Environment Agency · SK5535  https://environment.data.gov.uk/tiles/collections/survey/lidar_composite_first_return_dsm/2022/1/SK5535
+  https://resources.premierleague.com/premierleague/badges/t17.svg
+
+桑德兰    /    Stadium of Light
+  Sunderland AFC · 2026/27 visitor plan  https://images.gc.safcservices.com/b02edda0-b036-11f1-b9c9-81e4cccf481b.pdf#page=7
+  Sunderland AFC · site plan  https://images.gc.safcservices.com/51146560-87bb-11ef-be35-a91a2fedf24c.pdf#page=6
+  Seating blocks · Stadium of Light  https://stadiumsguide.com/football/stadium-of-light-sunderland-england/
+  Roker End · 2026/27 licensed standing  https://help.asksafc.com/hc/en-us/articles/27546575282961-Safer-Standing-Supporter-Code-of-Conduct
+  Foundation of Light · north seating  https://foundationoflight.co.uk/news/stadium-of-light-set-to-host-celebrity-football-match/
+  East Stand · seat pattern  https://www.computerweekly.com/feature/Connectivity-kicks-in-for-Sunderland-at-the-Stadium-of-Light
+  Historic England · West Stand supports  https://historicengland.org.uk/images-books/photos/item/PLA01/05/0042
+  Environment Agency · NZ35ne  https://environment.data.gov.uk/tiles/collections/survey/lidar_composite_first_return_dsm/2022/1/NZ3555
+  https://resources.premierleague.com/premierleague/badges/t56.svg
+
+托特纳姆热刺    /    Tottenham Hotspur Stadium
+  Tottenham Hotspur · Stadium guide  https://www.tottenhamhotspur.com/the-stadium/
+  Populous · Design and tiers  https://populous.com/uploads/2020/09/POPULOUS_THFC_Media-Kit_Digital.pdf
+  Populous · 4,801 facade panels  https://populous.com/article/facade-design-at-tottenham-hotspur-stadium
+  SBP · Cable roof engineering  https://www.sbp.de/en/project/tottenham-hotspur-stadium/
+  RIBA Journal · Roof details  https://www.ribaj.com/buildings/spurs-fc-london-stadium-roof-tottenham-pip-july-august-2019/
+  Tottenham Hotspur · Golden Cockerel  https://www.tottenhamhotspur.com/news/982719/golden-cockerel-returns-home
+  https://resources.premierleague.com/premierleague/badges/t6.svg
+
+地图与地形
+
+Contains OS data © Crown copyright and database right 2026.
+© Environment Agency copyright and/or database right 2022. All rights reserved.
+Contains public sector information licensed under the Open Government Licence v3.0.
+https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
+https://www.ordnancesurvey.co.uk/products/os-open-map-local
+https://www.data.gov.uk/dataset/92534f24-0b92-4b28-9986-347cf6678b39/lidar-composite-first-return-digital-surface-model-fz-dsm-1m
+
+材质、植被与环境光    /    CC0
+https://ambientcg.com/view?id=Grass001
+https://polyhaven.com/a/asphalt_02
+https://polyhaven.com/a/brick_wall_02
+https://polyhaven.com/a/brown_leather
+https://polyhaven.com/a/concrete
+https://polyhaven.com/a/concrete_wall_009
+https://polyhaven.com/a/fabric_leather_01
+https://polyhaven.com/a/farm_field_puresky
+https://polyhaven.com/a/galvanized_sheet_metal
+https://polyhaven.com/a/kloofendal_28d_misty_puresky
+https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky
+https://polyhaven.com/a/kloofendal_overcast_puresky
+https://polyhaven.com/a/kloppenheim_03_puresky
+https://polyhaven.com/a/kloppenheim_05_puresky
+https://polyhaven.com/a/kloppenheim_06_puresky
+https://polyhaven.com/a/oak_veneer_02
+https://polyhaven.com/a/overcast_soil_puresky
+https://polyhaven.com/a/qwantani_dusk_1_puresky
+https://polyhaven.com/a/qwantani_late_afternoon_puresky
+https://polyhaven.com/a/qwantani_puresky
+https://polyhaven.com/a/rectangular_paving
+https://polyhaven.com/a/tree_small_02
+https://polyhaven.com/a/white_oak_veneer
+https://polyhaven.com/a/worn_concrete_floor
+
+球场品牌标志
+https://commons.wikimedia.org/wiki/File:Vitality-logo-pink.svg
+https://www.avfc.co.uk/news/2026/march/17/fans-from-the-heart-to-villa-park/
+https://www.avfc.co.uk/news/2026/november/05/fans-pick-the-words-stitched-into-the-villa-park-dugout/
+https://www.xapobank.com/
+
+Manchester City FC 官网    https://www.mancity.com/dist/images/logos/crest.svg
+Manchester City FC 2025/26 球迷指南第 12 页    https://www.mancity.com/meta/media/j1pf5kya/mcfc-supporter-charter-2025-2026.pdf#page=12
+PUMA 官网    https://us.puma.com/_next/static/assets/icons/puma-logo.svg
+PUMA 在曼城官方球迷手册第 9 页刊登的图形    https://www.mancity.com/meta/media/3m5dlobc/201920-supporter-guide.pdf#page=9
+Etihad Airways 在曼城官方球迷手册第 9 页刊登的英文标识    https://www.mancity.com/meta/media/3m5dlobc/201920-supporter-guide.pdf#page=9
+Asahi Super Dry 英国官网    https://www.asahisuperdry.co.uk/logo
+Etihad Stadium 衬线历史稿    https://upload.wikimedia.org/wikipedia/commons/archive/0/08/20230922235305%21Etihad_Stadium_logo.svg
+Etihad Stadium 无衬线版    https://commons.wikimedia.org/wiki/File:Etihad_Stadium_logo.svg
+Etihad Airways    https://commons.wikimedia.org/wiki/File:Etihad-airways-logo.svg
+e&    https://commons.wikimedia.org/wiki/File:Eand_Logo_EN.svg
+Revolut Ltd    https://commons.wikimedia.org/wiki/File:Revolut.svg
+OKX    https://commons.wikimedia.org/wiki/File:OKX_logo.svg
+BYD Auto    https://commons.wikimedia.org/wiki/File:BYD_Auto_2022_logo.svg
+Betway    https://commons.wikimedia.org/wiki/File:Betway_Logo_%28black%29.svg
+Midea Group    https://commons.wikimedia.org/wiki/File:Midea.svg
+Nissan    https://commons.wikimedia.org/wiki/File:Nissan_brand_wordmark.svg
+曼城官方合作方列表    https://www.mancity.com/club/partners
+北看台启用测试照片    https://www.mancity.com/news/mens/north-stand-expansion-test-event-pass-man-city-63914903
+2026 年 8 月主场照片    https://www.mancity.com/news/mens/city-v-bournemouth-match-gallery-pl-23-aug-63923072
+2026 年 9 月主场照片    https://www.mancity.com/news/mens/city-v-coventry-match-gallery-pl-5-sep-63924208
+Medlock Square 官网    https://www.medlocksquare.com/our-story
+Co-op Live 场馆运营方 Oak View Group 资料册第 7 页    https://www.oakviewgroup.com/wp-content/uploads/2025/12/OVG_ArenaPortfolioHighlights_Brochure_2025_01-1.pdf#page=7
+AUX 矢量标    https://commons.wikimedia.org/wiki/File:Logo_AUX_Air_Conditioner_(China
+俱乐部对场边双层广告的说明    https://www.mancity.com/club/partners/aux
+Lucozade 英国官网    https://www.lucozade.com/
+英国内赛广告投放    https://www.mancity.com/news/club/lucozade-partnership-63905645
+Joie 官方透明图    https://dd.joiebaby.com/media/logo/default/Joie-Logo.png
+热身时的橙白分段效果    https://www.mancity.com/meta/media/namcvwll/rc-warm-up.png
+Wikimedia Commons    https://commons.wikimedia.org/wiki/File:PS_Logo_RGB.svg
+曼城的 LED 投放公告    https://www.mancity.com/news/club/man-city-publicis-sapient-partnership-announcement-63875679
+QNET 官网    https://www.qnet.net/wp-content/uploads/2024/07/QNET-logo-DM.svg
+Aldar 品牌官网    https://www.aldar.com/en/explore-aldar/aldar-brand
+Logo PDF    https://vazeno.files.cmp.optimizely.com/download/assets/ALDAR+logo.pdf/6e21346eec8f11f08d69b28805088663
+Asahi 英国网站    https://www.asahisuperdry.co.uk/logo
+赫尔城比赛图    https://www.mancity.com/meta/media/p2qmlm4b/2-0-cele.png
+曼城场边实拍    https://www.mancity.com/meta/media/e53hxj2j/maresca.png
+年报场景    https://www.mancity.com/meta/media/acait4ww/mcfc_annual_report_2025.pdf#page=31
+曼城比赛相册    https://www.mancity.com/news/mens/city-v-aek-athens-match-gallery-ucl-20-oct-63928096
+欧足联赛前名单    https://www.uefa.com/newsfiles/UCL/2027/2049591_LU.pdf
+场内暖场照片    https://www.mancity.com/meta/media/oi3fstao/ip207275-f.jpg
+比赛时下层环屏照片    https://www.mancity.com/meta/media/eq2cifys/gettyimages-2300654184-1-f-1.jpg
+UEFA 比赛规程    https://documents.uefa.com/r/Regulations-of-the-UEFA-Champions-League-2026/27/Article-74-Pitch-perimeter-advertising-boards-requirements-Online
+图形来源    https://commons.wikimedia.org/wiki/File:Lays-Logo.png
+UEFA 官方俱乐部图标    https://img.uefa.com/imgml/TP/teams/logos/700x700/50129.png
+
+座椅结构、装饰及观赛视角
+https://www.fercoseating.com/projects/sports/arsenal-fc
+https://www.avfc.co.uk/news/2025/february/24/victory-at-villa-park/
+https://www.brightonandhovealbion.com/the-1901-club-platinum
+https://www.chelseafc.com/en/news/article/members-window-for-new-season-ticket-applications-opens
+https://aviewfrommyseat.co.uk/venue/Coventry%2BBuilding%2BSociety%2BArena/9/
+https://www.everton.news/what-you-actually-get-if-you-buy-the-most-expensive-50000-seats-at-new-everton-stadium/
+https://www.soccerbible.com/design/photography/2017/05/inside-craven-cottage-with-photographer-charlie-coleman/
+https://commons.wikimedia.org/wiki/File%3AJohnny_Haynes_Stand_im_Craven_Cottage.jpg
+https://www.aroundthegrounds.org/grounds-hub/efl-championship/mkm-stadium/
+https://www.itfc.co.uk/news/2024/february/24/ticket-details---town-women-at-portman-road/
+https://www.leedsunited.com/en/turnstiles
+https://www.soccerbible.com/design/residence/residence-25-etihad-stadium-manchester-city/
+https://footballgroundguide.com/news/football-grounds-with-safe-standing
+https://www.newcastleunited.com/en/matches/mens-team/newcastle-united-v-liverpool-english-premier-league-20260823
+https://www.tottenhamhotspur.com/news/1074194/fixtures-202627-london-derbies-promoted-teams-other-key-dates
+https://www.westgreen.com/news/expedia-arsenal-stadium
+https://evertaut.co.uk/news-story/how-personalisation-can-help-your-stadium-seating-stand-out-from-the-crowd/
+https://commons.wikimedia.org/wiki/File%3ASir_Alex_Ferguson_Stand.jpg
+
+比赛日角旗及场地细节
+https://www.arsenalinsider.com/news/why-arsenal-will-not-have-club-badge-on-their-kits-for-the-24-25-premier-league-season/
+https://www.avfc.co.uk/match/mens/2025-26/g2562215/
+https://footballgroundguide.com/leagues/england.html
+https://footballgroundguide.com/news/vitality-stadium-bag-policy-explained-size-limits-rules-and-prohibited-items.html
+https://www.brentfordfc.com/en/filming-and-stadium-hire
+https://www.goal.com/en-us/lists/earls-court-best-option-chelsea-co-owner-blues-stadium-plans-obstacles-stamford-bridge-too-small/blt06a60e39e29f37e6
+https://www.bbc.co.uk/sport/live/football/67256800
+https://www.lutontown.co.uk/en/news/gallery-town-grab-crucial-draw-at-selhurst-park
+https://www.everton.news/david-moyes-will-be-buzzing-as-everton-expected-to-appoint-scout-responsible-for-signing-seamus-coleman/
+https://www.fulhamfc.com/news/2021/december/21/club-statement/
+https://www.swanseacity.com/news/gallery-hull-city-v-swansea-city-3
+https://www.itfc.co.uk/portmanroad
+https://www.leedsunited.news/transfers/every-incoming-and-outgoing-deal-leeds-united-concluded-on-transfer-deadline-day/
+https://www.liverpoolfc.com/news/important-reminder-safety-and-security-update-all-anfield-matches
+https://www.manchestercity.news/who-is-allen-obando-age-nationality-position-stats-as-south-american-could-join-manchester-city/
+https://www.manutd.com/en/club/visit-old-trafford/museum-stadium-tours/tour-packages
+https://www.newcastleunited.com/en/news/RCD%20Espanyol%20pre-match%20quiz%20article
+https://www.nottinghamforest.news/2025/06/18/nottingham-forests-2025-26-premier-league-fixture-list-in-full-three-key-dates-to-put-in-the-diary/
+https://footballgroundguide.com/news/stadium-of-light-bag-policy-explained-size-limits-rules-and-prohibited-items.html
+https://www.tottenhamhotspur.com/news/995467/the-201920-season-in-numbers
+https://www.manutd.com/en/news/detail/man-utd-update-on-return-of-fans-to-old-trafford-28-october-2020
+
+球场维护与技术区器材
+https://www.networldsports.com/forza-half-folding-box-goal.html
+https://www.harrodsport.com/football-goals/
+https://www.artisport.it/en/soccer-football-training-equipment/set-of-48-delimiters-443.html
+https://www.networldsports.co.uk/forza-360-mobile-ball-stop-net-12ft-20ft-high.html
+https://www.conwinleddisplay.com/sale-40368411-digital-football-stadium-led-screen-display-perimeter-for-advertising.html
+https://www.bbc.co.uk/sport/football/articles/ce9ree15yd0o
+https://sprinkler-irrigation.co.uk/products/hunter-i-80-sports-turf-rotor-4-opposing-nozzles-pop-up-adjustable-stainless-steel.html
+https://fernonorden.com/products/rescue-equipment/rescue-stretchers/rescue-stretcher-ferno-m71
+https://www.medisave.co.uk/products/medical-bag
+https://www.independent.co.uk/sport/football/premier-league-referees-var-howard-webb-b2136434.html
+https://www.goal.com/en/lists/explained-why-fulham-had-opener-chalked-off-chelsea-var-premier-league-clarify-controversial-referee-decision/bltd6b7f637db3baa8e
+https://www.espn.com/soccer/story/_/id/37630635/offside-five-subs-multiball
+https://www.sportsequip.co.uk/7-3m-x-2-4m-senior-4g-stadium-football-goals-pack-c-w-box-net-supports-nets.html
+
+老特拉福德、球员通道及雕塑
+https://www.manutd.com/en/news/detail/old-trafford-tunnel-refurbishment-completed-9-august-2024
+https://thewanderingquinn.com/manchester-united-museum-stadium-tour-review/
+https://commons.wikimedia.org/wiki/File%3ASir_Alex_Ferguson_statue_at_Old_Trafford.jpg
+https://www.manutd.com/en/club/visit-old-trafford/getting-here
+https://www.manutd.com/en/imagegallery/detail/exclusive-behind-the-scenes-gallery-of-ralf-rangnick-at-old-trafford
+https://www.irishexaminer.com/sport/soccer/arid-30826710.html
+
+带护栏座位与分区
+https://www.liverpoolfc.com/news/rail-seating-be-installed-remainder-kop
+https://backend.liverpoolfc.com/sites/default/files/2026-01/QARABAG_ACCESSIBILITY_NOTICE_619f3919f0a2a98e2c7ce92628119c5b.pdf#page=3
+
+日照方向与英国夏令时
+https://gml.noaa.gov/grad/solcalc/calcdetails.html
+https://www.gov.uk/when-do-the-clocks-change
+
+比赛用球及场边标识
+https://www.premierleague.com/en/news/4670742/new-puma-premier-league-ball-revealed-for-202627-season
+https://www.premierleague.com/resources/v1.37.7/i/svg-files/elements/pl-logo-light.svg
+https://commons.wikimedia.org/wiki/File:EA_Sports_FC_logo.svg
+
+
+three
+——————————————————————————————————————
+The MIT License
+
+Copyright © 2010-2026 three.js authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+
+
+fflate
+——————————————————————————————————————
+MIT License
+
+Copyright (c) 2026 Arjun Barrett
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+
+meshoptimizer
+——————————————————————————————————————
+MIT License
+
+Copyright (c) 2016-2026 Arseny Kapoulkine
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+
+@fontsource/barlow
+——————————————————————————————————————
+Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded, 
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+
+
+@fontsource/barlow-condensed
+——————————————————————————————————————
+Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded, 
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
