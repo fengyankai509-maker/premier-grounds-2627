@@ -67,6 +67,10 @@ https://resources.premierleague.pulselive.com/premierleague/document/2026/12/22/
 
 切尔西    /    Stamford Bridge
   Chelsea FC · Stand and tier map  https://www.chelseafc.com/en/seating-plan
+  Chelsea FC · West Stand and seating, June 2026  https://www.chelseafc.com/en/news/article/chelseas-2026-27-premier-league-fixtures-announced
+  Chelsea FC · Club Boxes, East and West  https://hospitality.chelseafc.com/venue-information
+  Chelsea FC · Level four Millennium Suites  https://events.chelseafc.com/venues/category/millennium-suites
+  Chelsea FC · Diamond Suite balcony  https://hospitality.chelseafc.com/match-by-match-hospitality-packages/millennium-suites-diamond-suite
   Chelsea FC · West Stand in August 2025  https://www.chelseafc.com/en/news/article/pre-season-briefing-2025-26-part-one
   Chelsea FC · Osgood memorial  https://www.chelseafc.com/en/news/article/the-peter-osgood-statue-story
   Chelsea FC · The Shed end wall  https://www.chelseafc.com/en/news/article/chelsea-vs-liverpool-postponed
@@ -144,6 +148,7 @@ https://resources.premierleague.pulselive.com/premierleague/document/2026/12/22/
 
 利物浦    /    Anfield
   Liverpool FC · stadium plan, p. 5  https://backend.liverpoolfc.com/sites/default/files/2026-01/LFC_Visiting_Fans_Booklet_be6a8654d01a9d32e6362c4ee2d2bd30.pdf#page=5
+  Anfield · 2026/27 blocks  https://www.thisisanfield.com/clubinfo/anfield/anfield-stadium-seating-plan/
   Liverpool FC · current aerial  https://www.liverpoolfc.com/news/anfield-crowned-uks-best-landmark-remarkable-venue-awards-2024
   KSS · Main Stand  https://www.kssgroup.com/projects/main-stand-liverpool
   KSS · Anfield Road Stand  https://www.kssgroup.com/projects/anfield-road-expansion-liverpool-2
@@ -174,6 +179,7 @@ https://resources.premierleague.pulselive.com/premierleague/document/2026/12/22/
   https://resources.premierleague.com/premierleague/badges/t4.svg
 
 诺丁汉森林    /    The City Ground
+  Forest · blocks and gates  https://s3.eu-west-1.amazonaws.com/gc-media-assets.gc.nffcservices.co.uk/cabdbb00-3d29-11ef-bfd2-03e3081fa373.pdf#page=11
   Nottingham Forest · John Robertson Stand  https://www.nottinghamforest.co.uk/news/2026/may/19/forest-to-honour-john-robertson-with-stand-renaming-at-sunday-s-season-finale/
   Forest · ground plan  https://s3.eu-west-1.amazonaws.com/gc-media-assets.gc.nffcservices.co.uk/7ce78290-c97f-11ed-860c-330d3ce1d4db.pdf#page=1
   Benoy · Trent End hospitality  https://docs.planning.org.uk/20231215/64/S58E3DNLILF00/mv6s1j5zctncoqvi.pdf#page=7
@@ -203,12 +209,23 @@ https://resources.premierleague.pulselive.com/premierleague/document/2026/12/22/
 
 地图与地形
 
+Natural Earth · 1:10m map units · boundaries simplified for the home ground map
+https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-0-details/
+
 Contains OS data © Crown copyright and database right 2026.
 © Environment Agency copyright and/or database right 2022. All rights reserved.
 Contains public sector information licensed under the Open Government Licence v3.0.
 https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
 https://www.ordnancesurvey.co.uk/products/os-open-map-local
 https://www.data.gov.uk/dataset/92534f24-0b92-4b28-9986-347cf6678b39/lidar-composite-first-return-digital-surface-model-fz-dsm-1m
+
+卫星植被指数与区域地表反射率
+ESA WorldCover Project 2021   /   CC BY 4.0
+Contains modified Copernicus Sentinel data (2021) processed by ESA WorldCover consortium.
+ESA WorldCover Sentinel-1 and Sentinel-2 10m Annual Composites was accessed on 2026-12-29 from https://registry.opendata.aws/esa-worldcover-vito-composites/
+https://doi.org/10.5281/zenodo.7254221
+https://creativecommons.org/licenses/by/4.0/
+Derived vegetation indices and landscape reflectance were reprojected, resampled and combined with OS vectors, elevation data and procedural materials.
 
 材质、植被与环境光    /    CC0
 https://ambientcg.com/view?id=Grass001
@@ -286,6 +303,28 @@ Asahi 英国网站    https://www.asahisuperdry.co.uk/logo
 UEFA 比赛规程    https://documents.uefa.com/r/Regulations-of-the-UEFA-Champions-League-2026/27/Article-74-Pitch-perimeter-advertising-boards-requirements-Online
 图形来源    https://commons.wikimedia.org/wiki/File:Lays-Logo.png
 UEFA 官方俱乐部图标    https://img.uefa.com/imgml/TP/teams/logos/700x700/50129.png
+曼城对桑德兰的官方相册    https://www.mancity.com/news/mens/city-v-sunderland-match-gallery-pl-20-sep-63925501
+赛前    https://www.mancity.com/meta/media/rproprrk/etihad.png
+热身    https://www.mancity.com/meta/media/33iawdiv/warm-up.png
+比赛    https://www.mancity.com/meta/media/2jnbmu21/1-0-enzo.png
+进球    https://www.mancity.com/meta/media/fkkhhjyk/4-2-semenyo.png
+英超 桑德兰队徽    https://resources.premierleague.com/premierleague/badges/t56.svg
+英超图标集的狮头    https://www.premierleague.com/resources/v1.60.4/i/svg-output/icons.svg#elements-pl-logo-dark
+Mandarin Oriental 标志    https://www.mandarinoriental.com/img/icons/logo-icon.svg
+品牌说明    https://press.mandarinoriental.com/new-visual-id/?lang=eng
+Experience Abu Dhabi    https://visitabudhabi.ae/-/media/feature/platform/header/logo/vectorexperience-abudhabi-logo.svg
+Yas Residences 项目网站    https://mancityyasresidences.ohana.ae/
+横版图形    https://cdn.prod.website-files.com/69579136c00b0d761f8919dd/697344d40d22d3ac615c3fcd_YASbyOhana_Logo_horizontal-white.svg
+PUMA 文字轮廓    https://commons.wikimedia.org/wiki/File:Puma-logo-(text
+曼城公告    https://www.mancity.com/news/club/manchester-city-has-today-announced-the-renewal-of-its-global-partnership-with-unilumin-63799261
+洲明英国案例    https://unilumin.de/manchester-city.html
+Usport X 6 产品表    https://www.unilumin.de/usport-x
+结构图    https://unilumin.de/assets/images/4/Usport%20X%20drawing-0031d308.jpg
+洲明英国区采访    https://www.coliseum-online.com/unilumin-led-work-does-the-talking/
+场内样图    https://unilumin.de/assets/images/0/Manchester_City-c67e0954.jpg
+Unilumin Sports 标志    https://www.uniluminsports.com/themes/pc/default/assets/images/logo.svg
+项目样图    https://unilumin.de/assets/images/f/1.3_supersized_branded_content_puma-2__original_-52e0fd9f.jpg
+Ventuz 场馆案例    https://www.ventuz.com/customers/story-manchester-city-stadium/
 
 座椅结构、装饰及观赛视角
 https://www.fercoseating.com/projects/sports/arsenal-fc
@@ -365,6 +404,48 @@ https://www.gov.uk/when-do-the-clocks-change
 https://www.premierleague.com/en/news/4670742/new-puma-premier-league-ball-revealed-for-202627-season
 https://www.premierleague.com/resources/v1.37.7/i/svg-files/elements/pl-logo-light.svg
 https://commons.wikimedia.org/wiki/File:EA_Sports_FC_logo.svg
+
+Craven Cottage · Aerial views and rooflines
+https://www.fineandcountry.co.uk/fulham-estate-agents/property-sale/5-bedroom-end-of-terrace-house-for-sale-in-sw6-london-stevenage-road/4096243
+https://www.onthemarket.com/details/15884809/
+https://forums.flightsimulator.com/t/question-about-melted-lego-block-looking-building-scenery/193227
+https://propertyauctions.io/listings/9fd7f747588e8a0da6155e039ee714be
+https://housle.io/celebrity/jason-statham-and-rosie-huntington-whiteley
+https://commons.wikimedia.org/wiki/File%3ACraven_Cottage_from_the_air_%28geograph_4604541_by_Thomas_Nugent%29.jpg
+https://www.pauldettmann.uk/suzy-is-shorrolds-a-herring/
+https://sports.khan.co.kr/article/202604160802003
+https://www.costar.com/article/1872539630/chelsea-fc-wins-bidding-battle-for-key-stamford-bridge-expansion-development-site
+https://commons.wikimedia.org/wiki/File%3AStevenage_Road_-_geograph.org.uk_-_1612798.jpg
+https://hirespace.com/Spaces/London/242557/Fulham-Pier/Thames-Bar/Events
+https://www.chestertons.co.uk/properties/21401052/sales/PRM250037
+
+Anfield · Aerial views and rooflines
+https://unsplash.com/s/photos/liverpool
+https://www.storyblocks.com/video/stock/iconic-anfield-stadium-home-to-legendary-liverpool-football-club-drone-point-of-view-348885157
+https://www.liverpoolfc.com/news/features/394275-photo-gallery-anfield-from-above
+https://unsplash.com/photos/an-aerial-view-of-a-stadium-and-surrounding-buildings-PRTfY6Aiasw
+https://www.goal.com/es/noticias/everton---liverpool-derbi-de-merseyside-cuan-cerca-esta-goodison-park-de-anfield/7rnn08gyzaqi11wl57g4zt4yq
+https://commons.wikimedia.org/wiki/File%3ALiverpool_anfield_road_stadium.jpg
+https://www.wonderdays.co.uk/blog/get-ready-for-a-trophy-day-out-with-football-themed-experiences
+https://www.architecturaldigest.com/gallery/most-architecturally-striking-soccer-stadiums
+https://www.liverpoolfc.com/info/local-residents
+
+Old Trafford · Aerial views and rooflines
+https://commons.wikimedia.org/wiki/File%3AManchester_United_Old_Trafford.jpg
+https://www.juniorgrassrootshub.com/academies
+https://www.agoda.com/hotel-football-old-trafford-a-tribute-portfolio-hotel_2/hotel/manchester-gb.html
+https://www.espn.com.br/futebol/artigo/_/id/6920536/veja-se-manchester-e-tao-ruim-como-diz-mulher-de-di-maria-e-por-que-bayern-deveria-ser-1%C2%AA-opcao-de-jogadores
+https://www.traffordhomechoice.co.uk/choice/content.aspx
+https://www.thrillophilia.com/attractions/platt-fields-park-manchester
+https://www.silverkris.com/inspiration/arts-culture/design-architecture/historic-football-stadiums/
+https://feverup.com/m/93018
+https://x.com/stadiumscorner/status/2050993597961367578
+https://www.santosfootballplanet.nl/europa/engeland/manchester/old-trafford/
+https://footballgroundguide.com/news/man-utd-reveal-exactly-how-new-2bn-old-trafford-stadium-project-will-be-funded-in-latest-update.html
+
+查尔顿看台后方记者席、曼城边屏
+https://www.dailydrone.co.uk/from-wigan-to-the-west/
+https://worldsoccertalk.com/news/lee-dixon-is-at-the-top-of-his-game-for-nbc-sports-20141028-CMS-120072.html
 
 
 three
