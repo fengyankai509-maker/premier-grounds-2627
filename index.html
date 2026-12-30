@@ -561,7 +561,7 @@ body.portal-open #stage{visibility:hidden;pointer-events:none}
 .pg-caption{gap:13px;padding:15px 4px 3px}
 .pg-caption>div{flex:1;min-width:0}
 .pg-caption h3{font-size:clamp(16px,1.18vw,21px);line-height:1.38;font-weight:670}
-.pg-caption :is(h3,p){white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pg-caption :is(h3,p){white-space:normal;overflow-wrap:anywhere;text-wrap:balance}
 .pg-caption p{font-size:clamp(13px,.92vw,16px);color:#9ca8b1;margin-top:4px}
 .pg-caption>.ico{color:#8c989d;width:19px;transition:transform .22s}
 .pg-footer{padding-top:29px;padding-bottom:max(36px,env(safe-area-inset-bottom));margin-top:clamp(58px,6vw,124px);border-top:1px solid var(--pg-rule);justify-content:space-between;gap:26px;color:#99a5ae}
@@ -923,6 +923,23 @@ body.flat #staticInfo{max-width:96vw;white-space:nowrap}
  .alb-actions{padding:3px 4px 3px 12px}
 }
 @media(prefers-reduced-motion:reduce){#alb-reel{scroll-behavior:auto}#alb-scale{transition:none}}
+
+
+@media(max-width:369px){
+ #portal .pg-links{gap:8px}
+ #portal .pg-links .pg-enter{padding-inline:13px}
+ .pg-links .pg-enter svg:last-child{display:none}
+ #portal .pg-album-link{padding-inline:11px}
+ #alb-logo{display:none}
+ #album .alb-top #alb-go{padding:0 10px}
+ .alb-actions>span{width:14px}
+ .alb-actions{gap:6px}
+ #alb-title{font-size:16px}
+ #alb-reel button span{font-size:10px}
+}
+@media(max-height:500px) and (orientation:landscape){
+ #portal .pg-album-link{height:40px}
+}
 
 </style>
 </head>
